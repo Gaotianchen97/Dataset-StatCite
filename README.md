@@ -24,6 +24,9 @@ Each logical dataset is provided in both Apache Parquet (`.parquet`) and CSV (`.
 
 The Parquet files in the current release total approximately 434 MB, whereas the equivalent CSV files total approximately 2.7 GB. Because several files are too large for ordinary GitHub repository storage, the data should be downloaded from GitHub Releases rather than through a standard repository clone.
 
+Links to paper_info and bib_coupling_network_edgelist (StatCite)
+Link: https://pan.baidu.com/s/17j9tfoP8rbP3SMRW-2yNIA?pwd=Stat Extraction Code: Stat
+
 ## Dataset Summary
 
 | Dataset                                      |       Rows | Main fields                                                  | Description                                                  |
