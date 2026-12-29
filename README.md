@@ -100,3 +100,17 @@ Users who require the publication years of individual papers can match `citing_p
 - Each `_withyear` table contains a single `year` variable. Publication years for other paper nodes can be obtained from `paper_info`.
 - Before analysis, users should check for missing metadata, duplicate edges, self-loops, and isolated nodes according to the requirements of their methods.
 - Any filtering, sampling, or edge-weight threshold should be reported because it may materially affect the resulting network structure.
+
+## License
+
+Copyright © 2026 Tianchen Gao.
+
+This work is licensed under the
+[Creative Commons Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+
+You are free to share and adapt this work for non-commercial purposes,
+provided that appropriate credit is given, a link to the license is
+provided, and any changes are indicated.
+
+For commercial use, please contact the authors for permission.
